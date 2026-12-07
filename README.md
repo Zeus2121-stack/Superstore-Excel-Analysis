@@ -2,6 +2,8 @@
 
 **Deep discounts are the main reason this retailer loses money.** Orders discounted over 20% lost **$135K** over 2014–2017. Capping discounts at 20% could add an estimated **$177K–$219K** of profit (**+62% to +77%**). This interactive Excel workbook answers a VP's question: which products, regions, categories and customer segments should the business target or avoid, and what will sales look like next year?
 
+> **Quick look:** [PDF preview of the workbook](workbook/superstore_analysis.pdf) · [Download the Excel file](workbook/superstore_analysis.xlsx)
+>
 > **Context:** This is a portfolio project built on the public [Superstore dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) (9,994 order lines from a fictional US office-supplies retailer, 2014–2017). The VP request is the project brief, not a real client.
 
 ![Profit by discount level](images/profit_by_discount.png)
@@ -18,7 +20,9 @@
 
 ## What's in the workbook
 
-[`workbook/superstore_analysis.xlsx`](workbook/superstore_analysis.xlsx). GitHub can't preview Excel files, so download it and open it in Excel 365 (it uses XLOOKUP, MAXIFS and slicers).
+**📄 [Preview the workbook as a PDF](workbook/superstore_analysis.pdf)** (4 pages: Insights, Dashboard, Profit Analysis, Regression) · **⬇️ [Download the Excel file](workbook/superstore_analysis.xlsx)** to use the interactive filters (Excel 365; it uses XLOOKUP, MAXIFS and slicers).
+
+The PDF shows the dashboard with all filters set to "All" and doesn't show the slicers, which only work in Excel.
 
 | Tab | What it does |
 |---|---|
@@ -64,6 +68,7 @@ python scripts/analysis.py
 
 ```
 ├── workbook/superstore_analysis.xlsx   # the interactive Excel workbook
+├── workbook/superstore_analysis.pdf    # PDF preview of the key tabs
 ├── data/superstore_orders.csv          # raw order lines (CSV copy so GitHub can preview it)
 ├── scripts/analysis.py                 # reproduces the key numbers and charts
 ├── images/                             # charts used in this README
